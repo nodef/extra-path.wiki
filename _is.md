@@ -1,0 +1,10 @@
+https://www.npmjs.com/package/is-absolute
+https://www.npmjs.com/package/is-relative
+https://www.npmjs.com/package/is-directory
+https://www.npmjs.com/package/is-valid-path
+https://www.npmjs.com/package/is-relative-path
+https://www.npmjs.com/package/path-is-inside
+https://www.npmjs.com/package/is-binary-path
+https://www.npmjs.com/package/is-path-in-cwd
+https://www.npmjs.com/package/is-path-cwd
+https://www.npmjs.com/package/path-exists
