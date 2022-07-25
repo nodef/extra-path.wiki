@@ -5,20 +5,20 @@ Get keyword name for file.
 <br>
 
 ```javascript
-keywordname(pth);
+keywordname(pth)
 // pth: file path
 ```
 
 ```javascript
-const {keywordname} = require('extra-path');
+const xpath = require('extra-path');
 
-keywordname("/home/user/open+source.txt");
+xpath.keywordname("/home/user/open+source.txt");
 // → 'open-source'
 
-keywordname("/home/user/closedSource.key");
+xpath.keywordname("/home/user/closedSource.key");
 // → 'closed-source'
 
-keywordname("/home/user/copyleft_licenses.tar.gz");
+xpath.keywordname("/home/user/copyleft_licenses.tar.gz");
 // → 'copyleft-licenses-tar'
 ```
 

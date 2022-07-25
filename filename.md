@@ -5,20 +5,20 @@ Get file name without extension.
 <br>
 
 ```javascript
-filename(pth);
+filename(pth)
 // pth: file path
 ```
 
 ```javascript
-const {filename} = require('extra-path');
+const xpath = require('extra-path');
 
-filename("/home/user/open+source.txt");
+xpath.filename("/home/user/open+source.txt");
 // → 'open+source'
 
-filename("/home/user/closedSource.key");
+xpath.filename("/home/user/closedSource.key");
 // → 'closedSource'
 
-filename("/home/user/copyleft_licenses.tar.gz");
+xpath.filename("/home/user/copyleft_licenses.tar.gz");
 // → 'copyleft_licenses.tar'
 ```
 

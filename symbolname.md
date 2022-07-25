@@ -5,20 +5,20 @@ Get symbol name for file.
 <br>
 
 ```javascript
-symbolname(pth);
+symbolname(pth)
 // pth: file path
 ```
 
 ```javascript
-const {symbolname} = require('extra-path');
+const xpath = require('extra-path');
 
-symbolname("/home/user/open+source.txt");
+xpath.symbolname("/home/user/open+source.txt");
 // → 'open_source'
 
-symbolname("/home/user/closedSource.key");
+xpath.symbolname("/home/user/closedSource.key");
 // → 'closedSource'
 
-symbolname("/home/user/copyleft_licenses.tar.gz");
+xpath.symbolname("/home/user/copyleft_licenses.tar.gz");
 // → 'copyleft_licenses_tar'
 ```
 
